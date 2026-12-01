@@ -54,6 +54,10 @@
               <name>registration_number</name>
               <value>{{ form_var_matricule|default:"" }}</value>
             </item>
+            <item>
+              <name>partner_type</name>
+              <value>parent</value>
+            </item>
           </qs_data>
           <post>False</post>
           <response_type>json</response_type>
