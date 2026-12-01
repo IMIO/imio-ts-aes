@@ -10,6 +10,7 @@ Changelog
 - [PP-820] Changed: increase homepage_data timeout and add force async on pp_acitivites.
 - [PP-824] Changed: the "M'enregistrer en tant que parent" form shows a success alert with a "Voir mes enfants" button instead of redirecting.
 - [PP-826] Changed: the "Recherche du parent", "Création du parent" and "Enregistrement validé" statuses of the parent registration workflow are hidden from the user.
+- [PP-827] Changed: parent search now filter on partner_type.
 
 3.8.0
 ----------------
