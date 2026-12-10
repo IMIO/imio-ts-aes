@@ -126,7 +126,7 @@ JSON_CELL_TYPES.update(
          "additional-data": [
             {
                "key": "data",
-               "url": "{{ passerelle_url }}passerelle-imio-ia-aes/aes/parents/{{ json.aes_id }}/invoices/"
+               "url": "{{ passerelle_url }}passerelle-imio-ia-aes/aes/parents/{{ json.aes_id }}/invoices/overview/"
             },
             {
                "key": "pp_forms",
