@@ -190,7 +190,7 @@ Veuillez r&#233;gler votre commande.&lt;/p&gt;
             </item>
             <item>
               <name>date</name>
-              <value>{{today}}</value>
+              <value>{{ form_workflow_data_bank_transaction_date|date:"Y-m-d" }}</value>
             </item>
             <item>
               <name>type</name>

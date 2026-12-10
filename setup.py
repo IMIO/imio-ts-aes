@@ -16,7 +16,7 @@ class inst(install):
         )
         os.system("sh " + path + "install_imio-ts-aes.sh")
 
-version = "3.8.1"
+version = "3.8.2"
 
 setup(
     name="imio-ts-aes",

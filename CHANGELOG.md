@@ -1,6 +1,11 @@
 Changelog
 =========
 
+3.8.2
+----------------
+
+- [PP-814] Changed: the payment date sent to iA.AES by the "Payer une facture" workflow is the bank transaction date instead of the day the payment is encoded.
+
 3.8.1
 ----------------
 
