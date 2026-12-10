@@ -161,7 +161,7 @@ Veuillez r&#233;gler votre commande.&lt;/p&gt;
         <item type="webservice_call" id="4">
           <label>Encodage du paiement</label>
           <method>POST</method>
-          <url>{{ passerelle_url }}passerelle-imio-ia-aes/aes/parents/{{ form_user_var_aes_id }}/invoices/{{form_var_facture_id}}/pay</url>
+          <url>{{ passerelle_url }}passerelle-imio-ia-aes/aes/parents/{{ form_user_var_aes_id }}/{% if form_var_facture_type == &quot;reminder&quot; %}reminders{% else %}invoices{% endif %}/{{form_var_facture_record_id|default:form_var_facture_id}}/pay</url>
           <post>False</post>
           <post_data>
             <item>
